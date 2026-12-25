@@ -1,0 +1,1 @@
+# Standalone sub-workspace isolated from top-level colcon build to avoid duplicate package names
