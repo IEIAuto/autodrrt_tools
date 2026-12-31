@@ -1,5 +1,7 @@
 # AutoDRRT Tools (`autodrrt_tools`)
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Development, calibration, annotation, map conversion, deployment inspection, performance pinning, and V2X tooling for **AutoDRRT 4.0** (aligned with the `x86/` and `board/` split).
 
 ## Repository Layout
@@ -22,6 +24,17 @@ autodrrt_tools/
 ```
 
 > Note: System monitoring packages (`node_state_monitor`, `autodrrt_system_monitor`) have been moved to [`IEIAuto/autodrrt_system`](https://github.com/IEIAuto/autodrrt_system).
+
+## Quick Start
+
+- **On-board Jetson/Orin health check & RT benchmark**:
+  ```bash
+  cd board/easy_deploy
+  chmod +x check_project/*.sh rt_test/*.sh
+  ./check_project/start.sh
+  ```
+- **CPU pinning & process latency analysis**: See `board/process_bond/process_bond.py` and `board/process_bond/anasys_test.py`.
+- **Calibration / Annotation / Map Conversion (`x86/`)**: Refer to each tool's internal `README.md` under `x86/`.
 
 ## Maintainer Team
 
